@@ -216,7 +216,7 @@ When adding or modifying questions/themes, always supply both `fr` and `en` prop
 ## 12. CI / Preview Workflow
 
 `.github/workflows/preview-pr.yml` deploys a PR preview to Surge.sh.  
-**Trigger:** comment `/preview` on any open pull request.  
+**Trigger:** comment `/preview` on any open pull request (repository owner and collaborators only).  
 **Requirement:** `SURGE_TOKEN` secret must be set in the repository's Actions secrets.  
 The preview URL is `https://pr-{PR_NUMBER}-test-maturity-preview.surge.sh`.
 
